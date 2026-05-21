@@ -1,0 +1,42 @@
+# Dependency directories
+node_modules/
+consumer/node_modules/
+producer/node_modules/
+
+# Compiled output
+dist/
+consumer/dist/
+producer/dist/
+build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Docker local data
+pgdata/
+
+# IDE / Editor configuration
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
