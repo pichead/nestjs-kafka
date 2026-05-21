@@ -128,12 +128,11 @@ npm run start:dev
 *(ตัวแปรสภาพแวดล้อมจะใช้ค่าเริ่มต้นสำหรับ localhost คือ `localhost:9092` อัตโนมัติ)*
 
 ### 3. รัน Consumer บนเครื่องตัวเอง
-เปิด Terminal ใหม่ย่อยที่โฟลเดอร์ `consumer/` จากนั้นกำหนดพอร์ต Postgres ให้ชี้ไปที่ `5433` (เนื่องจากใน `docker-compose` ได้แมปพอร์ตภายนอกเป็น `5433` เพื่อป้องกันพอร์ตซ้ำซ้อน):
+เปิด Terminal ใหม่ย่อยที่โฟลเดอร์ `consumer/` :
 ```bash
 cd consumer
 npm install
-# กำหนด Port ฐานข้อมูลเป็น 5433 เพื่อเชื่อมกับ Docker Postgres โลคอล
-DB_PORT=5433 npm run start:dev
+npm run start:dev
 ```
 *เท่านี้คุณก็จะสามารถแก้ไขโค้ด NestJS และทำ Hot-reload บนเครื่องโลคอลได้ทันที โดยที่ยังสามารถเช็คคิวและทดสอบ k6 ผ่าน `make run-test` ได้ตามปกติครับ!*
 
